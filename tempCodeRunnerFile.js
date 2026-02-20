@@ -1,0 +1,1 @@
+mongodb+srv://riteshmalik7015_db_user:89303375@cluster2.ecszxyz.mongodb.net/?appName=Cluster2
